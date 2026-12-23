@@ -1,23 +1,28 @@
-# Object files
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Test & coverage outputs
+coverage/
+
+# Legacy C build artifacts & debug symbols
 *.o
 *.ko
 *.obj
 *.elf
-
-# Libraries
 *.lib
 *.a
-
-# Shared objects (inc. Windows DLLs)
 *.dll
 *.so
 *.so.*
 *.dylib
-
-# Executables
 *.exe
 *.out
 *.app
 *.i*86
 *.x86_64
 *.hex
+*.tds
