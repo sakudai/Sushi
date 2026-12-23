@@ -1,0 +1,134 @@
+/* ==========================================================================
+   はまとん計算機 — Design Tokens (和モダン＆木目・陶器テイスト)
+   Light: 昼の檜カウンター / Dark: 夜の漆カウンター
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Typography */
+  --font-serif: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", Georgia, serif;
+  --font-sans: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+
+  /* Surfaces (Light — 和紙と白磁) */
+  --bg-canvas: #f7f3eb;
+  --bg-canvas-accent: #efe8da;
+  --bg-surface: #fcfbf7;
+  --bg-surface-elevated: #ffffff;
+  --bg-surface-muted: #f0eade;
+  --bg-subtle: #e9e2d4;
+
+  /* Roasted Hinoki Counter Rail (always warm dark wood contrast on summary) */
+  --bg-counter: #2c221b;
+  --bg-counter-inner: #362a21;
+  --bg-counter-muted: #423429;
+  --border-counter: rgba(245, 239, 228, 0.14);
+  --text-counter: #f5efe4;
+  --text-counter-muted: #cabca8;
+  --text-counter-gold: #dfbe74;
+
+  /* Ink & Borders */
+  --text-primary: #221c18;
+  --text-secondary: #594f47;
+  --text-tertiary: #75695f;
+  --border-hairline: #e2d9ca;
+  --border-strong: #c8bba6;
+
+  /* Brand & Status Accents (Hanko Vermilion & Deep Indigo) */
+  --accent-primary: #c84630;
+  --accent-primary-hover: #ae3925;
+  --accent-primary-soft: rgba(200, 70, 48, 0.1);
+  --accent-secondary: #2e4761;
+  --accent-gold: #a6802c;
+  --status-ok: #4d7548;
+  --status-ok-bar: #79a66f;
+  --status-warn: #b87c18;
+  --status-warn-bar: #dfaa44;
+  --status-over: #c84630;
+  --status-over-bar: #e36a54;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(34, 28, 24, 0.05);
+  --shadow-sm: 0 4px 14px rgba(34, 28, 24, 0.06), 0 1px 2px rgba(34, 28, 24, 0.04);
+  --shadow-lg: 0 18px 42px rgba(34, 28, 24, 0.16), 0 4px 12px rgba(34, 28, 24, 0.08);
+  --shadow-counter: 0 14px 34px rgba(30, 21, 14, 0.22);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 140ms;
+  --duration-med: 240ms;
+
+  /* Layout */
+  --container-max: 1120px;
+  --mobile-bar-height: 78px;
+}
+
+@supports (color: oklch(0.5 0.1 50)) {
+  :root {
+    --bg-canvas: oklch(0.964 0.013 84);
+    --bg-canvas-accent: oklch(0.93 0.02 82);
+    --bg-surface: oklch(0.988 0.006 85);
+    --accent-primary: oklch(0.535 0.168 30);
+    --accent-primary-hover: oklch(0.47 0.16 30);
+    --accent-secondary: oklch(0.39 0.055 248);
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg-canvas: #171412;
+  --bg-canvas-accent: #1e1916;
+  --bg-surface: #221d19;
+  --bg-surface-elevated: #2a241f;
+  --bg-surface-muted: #2d2620;
+  --bg-subtle: #383028;
+
+  --bg-counter: #1d1713;
+  --bg-counter-inner: #27201a;
+  --bg-counter-muted: #352b23;
+  --border-counter: rgba(242, 236, 225, 0.12);
+  --text-counter: #f2ece1;
+  --text-counter-muted: #b8aa98;
+  --text-counter-gold: #dfc070;
+
+  --text-primary: #f2ece1;
+  --text-secondary: #c9bcae;
+  --text-tertiary: #a59889;
+  --border-hairline: #3a322b;
+  --border-strong: #53483d;
+
+  --accent-primary: #df5b44;
+  --accent-primary-hover: #ea715b;
+  --accent-primary-soft: rgba(223, 91, 68, 0.16);
+  --accent-secondary: #8fb2d4;
+  --accent-gold: #d4af5a;
+  --status-ok: #88be7e;
+  --status-ok-bar: #7eb574;
+  --status-warn: #e0af4f;
+  --status-warn-bar: #e0af4f;
+  --status-over: #ea6c56;
+  --status-over-bar: #ea6c56;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.28), 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 20px 48px rgba(0, 0, 0, 0.5), 0 4px 12px rgba(0, 0, 0, 0.35);
+  --shadow-counter: 0 16px 38px rgba(0, 0, 0, 0.45);
+}
+
+@supports (color: oklch(0.5 0.1 50)) {
+  :root[data-theme="dark"] {
+    --bg-canvas: oklch(0.195 0.008 55);
+    --bg-surface: oklch(0.24 0.011 55);
+    --accent-primary: oklch(0.62 0.17 30);
+    --accent-primary-hover: oklch(0.68 0.165 30);
+  }
+}
